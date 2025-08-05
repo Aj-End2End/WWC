@@ -39,11 +39,11 @@ const galleryImages = [
   "images/GALLERY/WWC - 2 GALLERY - 6.jpg",
 ];
 
-const floorImages = [
-  "images/FLOOR PLAN/1.jpg",
-  "images/FLOOR PLAN/2.jpg",
-  "images/FLOOR PLAN/3.jpg",
-];
+// const floorImages = [
+//   "images/FLOOR PLAN/1.jpg",
+//   "images/FLOOR PLAN/2.jpg",
+//   "images/FLOOR PLAN/3.jpg",
+// ];
 
 const aminitiesImages = [
   {
@@ -79,11 +79,11 @@ const BodyContent = () => {
   const [open, setOpen] = useState(false);
   const [modalButtonTitle, setModalButtonTitle] = useState("");
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [floor, setFloor] = useState(0);
+  // const [floor, setFloor] = useState(0);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [formError, setFormError] = useState(false);
   const totalImages = images.length;
-  const totalFloors = floorImages.length;
+  // const totalFloors = floorImages.length;
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -111,15 +111,15 @@ const BodyContent = () => {
     setCurrentIndex((prevIndex) => (prevIndex - 1 + totalImages) % totalImages);
   };
 
-  const prevSlide2 = () => {
-    setFloor((prevFloor) =>
-      prevFloor === 0 ? totalFloors - 1 : prevFloor - 1
-    );
-  };
+  // const prevSlide2 = () => {
+  //   setFloor((prevFloor) =>
+  //     prevFloor === 0 ? totalFloors - 1 : prevFloor - 1
+  //   );
+  // };
 
-  const nextSlide2 = () => {
-    setFloor((prevFloor) => (prevFloor + 1) % totalFloors);
-  };
+  // const nextSlide2 = () => {
+  //   setFloor((prevFloor) => (prevFloor + 1) % totalFloors);
+  // };
 
   const handleOpenModal = (title) => {
     setModalButtonTitle(title);
@@ -403,49 +403,6 @@ const BodyContent = () => {
                     <p />
                   </div>
                 </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="floor-plan">
-          <h1 className="text-4xl sm:text-4xl md:text-5xl lg:text-[48px] font-bold text-center my-8 transition-all duration-300">
-            FLOOR PLANS
-          </h1>
-          <div className="container-fl">
-            <div className="sliderer">
-              <div
-                className="slider__slides"
-                onClick={() => handleOpenModal("Enquiry")}
-              >
-                <div className="slider__slide active">
-                  <img
-                    src={floorImages[floor]}
-                    alt="slider"
-                    className="slider-image"
-                  />
-                </div>
-              </div>
-              <div
-                id="nav-button--prev"
-                className="slider__nav-button"
-                onClick={prevSlide2}
-              />
-              <div
-                id="nav-button--next"
-                className="slider__nav-button"
-                onClick={nextSlide2}
-              />
-              <div className="slider__nav">
-                {floorImages.map((_, index) => (
-                  <div
-                    key={index}
-                    className={`slider__navlink ${
-                      index === floor ? "active" : ""
-                    }`}
-                    onClick={() => setFloor(index)}
-                  />
-                ))}
               </div>
             </div>
           </div>

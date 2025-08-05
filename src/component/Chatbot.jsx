@@ -94,7 +94,7 @@ const Chatbot = () => {
     "Get a call back",
   ];
 
-  const configurations = ["Studio Apartment", "1 BHK", "2 BHK"];
+  const configurations = ["3 BHK", "4 BHK"];
 
   const addMessage = (text, isUser = false) => {
     setMessages((prev) => [...prev, { text, isUser }]);
@@ -244,7 +244,7 @@ const Chatbot = () => {
   useEffect(() => {
     if (isOpen && messages.length === 0) {
       addMessage(
-        "Hey, I am Shrikant Koli ! Welcome to L&T Island Cove Project."
+        "Hey, I am Shrikant Koli ! Welcome to Wadhwa Wise City Project."
       );
     }
   }, [isOpen]);
