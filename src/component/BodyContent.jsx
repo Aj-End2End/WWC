@@ -18,10 +18,10 @@ const images = [
 const Features = [
   "Mumbai's first Heirloom land.",
   "20 Mins from Upcoming Navi Mumbai Airport.",
-  "Mountain View Plots.",
-  "Garden View Plots.",
+  "Mountain View Plots/Flats.",
+  "Garden View Plots/Flats.",
   "25+ Exemplary Amenities.",
-  "50,000 Sq Ft of Recreational Zone : THE GARDENS"
+  "50,000 Sq Ft of Recreational zone",
 ];
 
 // const data = [
@@ -195,7 +195,7 @@ const BodyContent = () => {
             <img
               src={images[currentIndex]}
               alt="slider"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-fill"
             />
             <button
               className="absolute left-2 top-1/2 transform -translate-y-1/2 text-2xl text-white p-2 rounded-full"
@@ -259,15 +259,14 @@ const BodyContent = () => {
               WADHWA WISE CITY, PANVEL
             </h1>
             <p className="text-gray-900 sm:text-lg md:text-lg lg:text-xl xl:text-xl mb-4 sm:mb-6 text-justify">
-              Wadhwa Wise City, the First Integrated Township Plan of NAINA is
+              Wadhwa Wise City, the First Integrated Township under NAINA is
               spread across 138 acres in the serene surroundings of Prabal Machi
-              Hills. Wadhwa City, Panvel offers a grand lifestyle allowing you
-              to own breathtaking Apartments to Plots/Bungalows and Plotted Land
-              for Senior's Living close to Mumbai. Surrounded by soothing greens
-              & hills, this residential locale includes amenities such as Kid’s
-              Play Area, Jogging Track, Outdoor Gym, Yoga Lawn, Multipurpose
-              Court, Rock Garden, Nature Trails and more adding to your peaceful
-              lifestyle.
+              Hills. Wadhwa Wise City, Panvel offers grand lifestyle with
+              breathtaking Apartments and Plots/Bungalows close to
+              Mumbai. Surrounded by soothing Greens hills, this residential
+              locale includes amenities such as Kid’s Play Area, Jogging Track,
+              Outdoor Gym, Yoga Lawn, Multipurpose Court, Rock Garden, Nature
+              Trails and many more adding to the peaceful lifestyle.
             </p>
             <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold mt-6 mb-4">
               Project Highlights
@@ -327,7 +326,7 @@ const BodyContent = () => {
                 <img
                   src={src}
                   alt={`Gallery ${index + 1}`}
-                  className="w-full h-[300px] object-cover transition-all duration-100 ease-out group-hover:scale-104 group-hover:filter-none"
+                  className="w-full h-[300px] object-fill transition-all duration-100 ease-out group-hover:scale-104 group-hover:filter-none"
                 />
               </div>
             ))}
@@ -342,7 +341,7 @@ const BodyContent = () => {
             {aminitiesImages.map((item, index) => (
               <div className="aminitiesImage-item" key={index}>
                 <img
-                  className="w-full h-48 object-cover"
+                  className="w-full h-48 object-fill"
                   src={item.src}
                   alt={`Amenities ${index + 1}`}
                 />
