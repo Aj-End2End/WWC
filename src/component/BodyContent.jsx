@@ -191,11 +191,11 @@ const BodyContent = () => {
     <>
       <div>
         <div className="flex flex-col lg:flex-row " id="home">
-          <div className="relative w-full lg:w-[70%] h-1/2 lg:h-screen">
+          <div className="relative w-full lg:w-[70%] lg:h-screen">
             <img
               src={images[currentIndex]}
               alt="slider"
-              className="w-full h-full object-fill"
+              className="max-w-full max-h-full object-contain"
             />
             <button
               className="absolute left-2 top-1/2 transform -translate-y-1/2 text-2xl text-white p-2 rounded-full"

@@ -244,7 +244,7 @@ const Chatbot = () => {
   useEffect(() => {
     if (isOpen && messages.length === 0) {
       addMessage(
-        "Hey, I am Shrikant Koli ! Welcome to Wadhwa Wise City Project."
+        "Hey, I am Kranti Chavan ! Welcome to Wadhwa Wise City Project."
       );
     }
   }, [isOpen]);
@@ -284,7 +284,7 @@ const Chatbot = () => {
             </text>
           </svg>
           <img
-            src="images/venkatesh.jpg"
+            src="images/kranti.jpg"
             alt="Chat"
             className="chat-profile"
           />
@@ -294,12 +294,12 @@ const Chatbot = () => {
           <div className="chatbot-window">
             <div className="chatbot-header">
               <img
-                src="images/venkatesh.jpg"
+                src="images/kranti.jpg"
                 alt="Agent"
                 className="agent-profile"
               />
               <div className="agent-info">
-                <h3>Shrikant Koli</h3>
+                <h3>Kranti Chavan</h3>
               </div>
               <button className="close-button" onClick={() => setIsOpen(false)}>
                 ×
