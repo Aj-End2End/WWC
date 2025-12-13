@@ -63,7 +63,7 @@ const Terms = () => {
         </ul>
       </div>
 
-      <footer classname="foot_sec">
+      <footer className="foot_sec">
         <div className="foot_top bg-gray-800 text-white py-8 text-center">
           <div className="container mx-auto px-4">
             <div className="row">

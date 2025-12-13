@@ -87,7 +87,7 @@ const FormModal = (props) => {
     }
   }, [props.open]);
 
-  console.log("Formik", formik.values);
+  // console.log("Formik", formik.values);
 
   return (
     <div

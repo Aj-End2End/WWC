@@ -49,26 +49,32 @@ const aminitiesImages = [
   {
     src: "images/AMENITIES/WWC - 2 AMENITIES - 1.jpg",
     label: "Yoga Lawn",
+    alt: "wadhwa wise city lawn"
   },
   {
     src: "images/AMENITIES/WWC - 2 AMENITIES - 2.jpg",
     label: "Kids Play Area",
+    alt: "wadhwa kids play area"
   },
   {
     src: "images/AMENITIES/WWC - 2 AMENITIES - 3.jpg",
     label: "Nature Trails",
+    alt: "wadhwa wise city trails"
   },
   {
     src: "images/AMENITIES/WWC - 2 AMENITIES - 4.jpg",
     label: "Multipurpose Court",
+    alt: "wadhwa wise city court"
   },
   {
     src: "images/AMENITIES/WWC - 2 AMENITIES - 5.jpg",
     label: "Chess Plaza",
+    alt: "wadhwa chess plaza"
   },
   {
     src: "images/AMENITIES/WWC - 2 AMENITIES - 6.jpg",
     label: "Open Gym",
+    alt: "wadhwa wise city gym"
   },
 ];
 
@@ -194,7 +200,7 @@ const BodyContent = () => {
           <div className="relative w-full lg:w-[70%] lg:h-screen">
             <img
               src={images[currentIndex]}
-              alt="slider"
+              alt="wadhwa wise city project in navi mumbai"
               className="max-w-full max-h-full object-contain"
             />
             <button
@@ -203,7 +209,7 @@ const BodyContent = () => {
             >
               <img
                 src="images/LEFT_ARR-removebg-preview.png"
-                alt="Previous"
+                alt="3 BHK near navi mumbai airport"
                 className="w-6 h-6" // Adjust the width and height to match the size of the ChevronLeft icon
               />
             </button>
@@ -213,7 +219,7 @@ const BodyContent = () => {
             >
               <img
                 src="images/RIGHT_ARR__2_-removebg-preview.png"
-                alt="Previous"
+                alt="4 BHK in navi mumbai"
                 className="w-6 h-6" // Adjust the width and height to match the size of the ChevronLeft icon
               />
             </button>
@@ -325,7 +331,7 @@ const BodyContent = () => {
               <div className="gallery-item group" key={index}>
                 <img
                   src={src}
-                  alt={`Gallery ${index + 1}`}
+                  alt="wadhwa wise city in panvel"
                   className="w-full h-[300px] object-fill transition-all duration-100 ease-out group-hover:scale-104 group-hover:filter-none"
                 />
               </div>
@@ -343,7 +349,7 @@ const BodyContent = () => {
                 <img
                   className="w-full h-48 object-fill"
                   src={item.src}
-                  alt={`Amenities ${index + 1}`}
+                  alt={item.alt}
                 />
                 <h2
                   className="text-center m-2"
@@ -389,7 +395,7 @@ const BodyContent = () => {
               >
                 <img
                   src="images/GALLERY/WWC - 2 GALLERY - 4.jpg"
-                  alt="Home Tour"
+                  alt="wadhwa wise city home tour"
                 />
                 <div className="gallery-item-caption">
                   <div>
@@ -566,7 +572,7 @@ const BodyContent = () => {
             <img
               className="qr-logo w-26 md:w-39"
               src="images/QR.jpg"
-              alt="QR-logo"
+              alt="wadhwa wise city rera"
             />
           </div>
         </div>

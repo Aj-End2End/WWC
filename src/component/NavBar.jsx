@@ -45,7 +45,6 @@ const NavBar = () => {
             {navItems.map((item) => (
               <Link
                 key={item.name}
-                smooth
                 to={item.path}
                 className="text-gray-600 hover:underline hover:text-black transition duration-200 text-sm md:text-xs lg:text-sm pb-1"
               >
